@@ -19,3 +19,4 @@ the
 6=a 
 7=b
 print("The value of a is", a)
+print("The value of b is", b)
