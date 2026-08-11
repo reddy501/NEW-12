@@ -9,3 +9,6 @@ a=1
 b=2
 c=a+b
 print("The sum of", a, "and", b, "is", c)
+
+oil =100
+print("The price of oil is", oil)
